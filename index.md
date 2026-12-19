@@ -15,8 +15,6 @@ title: Welcome to asdawej's space!!!
 
 **Hanize - Civil War in Russia:** [asdawej_hanize_Civil-War-in-Russia](https://paratranz.cn/projects/16713)
 
-**GD Shader Script:** [asdawej_gd-shader-script](https://github.com/asdawej/gd-shader-script)
-
 **Ridmag's Board Game Engine:** [asdawej_ridmag-s-board-game-engine](https://github.com/asdawej/ridmag-s-board-game-engine)
 
 <!--東方&西方&連縁-->
@@ -36,9 +34,6 @@ title: Welcome to asdawej's space!!!
 - [Python文档](https://docs.python.org/zh-cn/3/)
 - [PyPI](https://pypi.org/) & [TestPyPI](https://test.pypi.org/)
     <!--PyPI下级目录-->
-    - [PyWin32](https://mhammond.github.io/pywin32/)
-    - [PyInstaller](https://pyinstaller.org/)
-    - [SetupTools](https://setuptools.pypa.io/en/latest/)
     - [SymPy](https://docs.sympy.org/)
     - [NumPy](https://numpy.org/doc/1.23/)
     - [PythonNet](https://github.com/pythonnet/pythonnet/)
@@ -47,11 +42,7 @@ title: Welcome to asdawej's space!!!
     - [Pandas](https://pandas.pydata.org/pandas-docs/stable/)
     - [autopep8](https://github.com/hhatto/autopep8)
     - [MySQL](https://mysqlclient.readthedocs.io/)
-    - [PyGame](https://www.pygame.org/docs/)
     - [EasyGui](https://easygui.readthedocs.io/en/latest/)
-    - [SchemDraw](https://readthedocs.org/projects/schemdraw/)
-    - [jieba](https://github.com/fxsjy/jieba/)
-    - [wordcloud](http://amueller.github.io/word_cloud/)
 - [Godot文档](https://docs.godotengine.org/zh-cn/4.x/index.html)
 - [MATLAB文档](https://ww2.mathworks.cn/help/matlab/index.html)
 - [Visual Basic文档](https://docs.microsoft.com/zh-cn/dotnet/visual-basic/)
@@ -73,17 +64,12 @@ title: Welcome to asdawej's space!!!
     - [Python](https://www.liaoxuefeng.com/wiki/1016959663602400)
 - [WolframAlpha](https://www.wolframalpha.com/)
 - [萌娘百科](https://zh.moegirl.org.cn/Mainpage)
-- [樱花动漫](http://www.imomoedm.com/)
 - [ModDB](https://www.moddb.com/)
 - [ParaTranz](https://paratranz.cn/projects)
 - [骑砍中文站](https://www.mountblade.com.cn/index.html)
 - [CSKZCN](https://www.cskzcn.com/)
 - [香蕉网-CS 1.6-地图](https://gamebanana.com/mods/cats/5474)
-- [Stack_Overflow](https://stackoverflow.com/) & [Stack_Overflow_CN](https://stackoverflow.org.cn/)
 - [LeetCode](https://leetcode.cn/)
-- [OSCS](https://www.oscs1024.com/)
-- [OI Wiki](https://oi-wiki.org/)
-- [TexPage](https://texpage.com/console/mine/)
 - [问卷星](https://www.wjx.cn/)
 - [有道云笔记](https://note.youdao.com/web/)
 - [QQ邮箱](https://mail.qq.com/cgi-bin/frame_html)
